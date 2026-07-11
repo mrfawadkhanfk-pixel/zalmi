@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Charsadda placeholder image">
+  <rect width="800" height="600" fill="#F2EBD8"/>
+  <g fill="none" stroke="#1B2D1B" stroke-width="12" stroke-linecap="round" opacity="0.30">
+    <ellipse cx="400" cy="290" rx="215" ry="140"/>
+    <path d="M250 260 Q400 190 550 260"/>
+    <path d="M262 330 Q400 278 538 330"/>
+  </g>
+  <circle cx="400" cy="290" r="16" fill="#C4963B" opacity="0.75"/>
+  <text x="400" y="472" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="42" font-weight="bold" fill="#1B2D1B" opacity="0.88">Charsadda</text>
+  <text x="400" y="512" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" letter-spacing="4" fill="#C4963B" opacity="0.85">ZALMI &amp; SONS</text>
+</svg>
